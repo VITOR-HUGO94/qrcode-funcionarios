@@ -1,0 +1,26 @@
+# Ignorar tudo dentro de vendor...
+/vendor/*
+
+# ...mas manter a biblioteca phpqrcode (necessária para o projeto funcionar sem Composer)
+!/vendor/phpqrcode/
+!/vendor/phpqrcode/**
+/.env
+
+# Logs e temporários
+*.log
+*.tmp
+/tmp/
+.cache/
+.cache/**
+.cache
+.DS_Store
+Thumbs.db
+
+# IDE/Editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Arquivos de ambiente (se vier a usar)
+.env
+.env.*
